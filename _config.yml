@@ -4,7 +4,7 @@
 title: Physical Chemistry with Python
 author: Xavier Prat-Resina pratr001@r.umn.edu
 logo: logo.png
-copyright: "2024 CC BY"
+copyright: "2025 CC BY"
 favicon: "favicon.ico"
 
 # Force re-execution of notebooks on each build.
@@ -24,12 +24,15 @@ bibtex_bibfiles:
 
 # Information about where the book exists on the web
 repository:
-  url: https://github.com/executablebooks/jupyter-book  # Online location of your book
-  path_to_book: docs  # Optional path to your book, relative to the repository root
-  branch: master  # Which branch of the repository should be used when creating links (optional)
+  url: https://github.com/xavierprat/Physical-Chemistry-with-Python-Book
+  path_to_book: .  # assuming your book is in the root of the repo
+  branch: main  # or "master" if you're still using that
 
 # Add GitHub buttons to your book
-# See https://jupyterbook.org/customize/config.html#add-a-link-to-your-repository
 html:
   use_issues_button: true
   use_repository_button: true
+  baseurl: /Physical-Chemistry-with-Python-Book/
+
+# For correct sitemap and URL resolution
+site_url: https://xavierprat.github.io/Physical-Chemistry-with-Python-Book/
